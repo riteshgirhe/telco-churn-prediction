@@ -1,0 +1,54 @@
+{
+  "chosen": "Logistic regression",
+  "features": [
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "tenure",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "MonthlyCharges",
+    "tenure_band",
+    "addon_count",
+    "has_internet",
+    "num_services",
+    "has_protection",
+    "streams",
+    "has_family",
+    "is_autopay",
+    "is_month_to_month",
+    "is_new",
+    "avg_monthly_spend",
+    "charge_gap",
+    "charge_per_service"
+  ],
+  "tuned_params": {
+    "logistic": {},
+    "rf": {
+      "model__max_depth": 12,
+      "model__max_features": 0.3,
+      "model__min_samples_leaf": 32,
+      "model__n_estimators": 334
+    },
+    "xgb": {
+      "model__colsample_bytree": 0.9436063712881633,
+      "model__learning_rate": 0.041149615546913355,
+      "model__max_depth": 2,
+      "model__min_child_weight": 3,
+      "model__n_estimators": 356,
+      "model__reg_lambda": 8.68943933974746,
+      "model__subsample": 0.6943939678995823
+    }
+  }
+}

@@ -1,0 +1,4 @@
+model,roc_auc,roc_auc_std,pr_auc,pr_auc_std,brier,recall@0.5,precision@0.5,train_pr_auc,pr_gap
+Logistic regression,0.846,0.013,0.662,0.03,0.1346,0.537,0.673,0.671,0.01
+Random forest (tuned),0.846,0.011,0.661,0.022,0.1351,0.492,0.661,0.722,0.061
+XGBoost (tuned),0.848,0.012,0.664,0.025,0.1342,0.533,0.66,0.705,0.041
