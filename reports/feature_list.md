@@ -1,0 +1,33 @@
+# Final features
+
+- gender
+- SeniorCitizen
+- Partner
+- Dependents
+- tenure
+- PhoneService
+- MultipleLines
+- InternetService
+- OnlineSecurity
+- OnlineBackup
+- DeviceProtection
+- TechSupport
+- StreamingTV
+- StreamingMovies
+- Contract
+- PaperlessBilling
+- PaymentMethod
+- MonthlyCharges
+- tenure_band
+- addon_count
+- has_internet
+- num_services
+- has_protection
+- streams
+- has_family
+- is_autopay
+- is_month_to_month
+- is_new
+- avg_monthly_spend
+- charge_gap
+- charge_per_service
