@@ -1,0 +1,10 @@
+{
+  "assumptions": {
+    "contact_cost": 10.0,
+    "discount": 0.2,
+    "months": 12,
+    "accept": 0.3
+  },
+  "threshold_B": 0.21999999999999997,
+  "policy_A": "contact if expected_gain > 0"
+}
