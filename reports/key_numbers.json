@@ -1,0 +1,6 @@
+{
+  "break_even_acceptance": 0.035,
+  "n_test": 1409,
+  "churners_test": 374,
+  "n_train": 5634
+}
