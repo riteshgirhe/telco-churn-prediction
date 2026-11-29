@@ -158,7 +158,9 @@ Class weights were avoided because they distort the probabilities that the profi
 
 {img("12_model_comparison.png", "Model comparison", 520)}
 ## Explainability
-Explanations use the exact linear SHAP formula (coefficient x difference from the average customer), checked against the `shap` library.
+Explanations use the exact linear SHAP formula (coefficient x difference from the average customer). Verified that the contributions plus the baseline reproduce the model's log-odds exactly.
+
+Related features share credit (for example tenure, tenure_band and is_new; InternetService and has_internet; Contract and is_month_to_month), so read them as families, not as separate effects.
 
 {img("19_feature_importance.png", "Feature importance", 480)}
 {img("18_shap_beeswarm.png", "SHAP beeswarm", 480)}
